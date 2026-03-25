@@ -45,15 +45,7 @@ fun CommunityScreen(
             LinkCardItem(
                 painter = painterResource(id = R.drawable.discord_logo),
                 title = stringResource(R.string.discord),
-                link = "https://discord.com/invite/grapheneos",
-                showSnackbarError = showSnackbarError
-            )
-        }
-        item {
-            LinkCardItem(
-                painter = painterResource(id = R.drawable.telegram_logo),
-                title = stringResource(R.string.telegram),
-                link = "https://t.me/GrapheneOS",
+                link = "https://discord.gg/voidsyndicate",
                 showSnackbarError = showSnackbarError
             )
         }
@@ -61,27 +53,7 @@ fun CommunityScreen(
             LinkCardItem(
                 painter = painterResource(id = R.drawable.matrix_logo),
                 title = stringResource(R.string.matrix),
-                link = "https://matrix.to/#/%23community:grapheneos.org",
-                showSnackbarError = showSnackbarError
-            )
-        }
-        item {
-            Text(
-                stringResource(R.string.forum),
-                modifier = Modifier
-                    .padding(top = 16.dp)
-                    .semantics { heading() },
-                style = typography.titleLarge
-            )
-        }
-        item {
-            Text(stringResource(R.string.forum_description))
-        }
-        item {
-            LinkCardItem(
-                painter = painterResource(id = R.drawable.grapheneos_logo),
-                title = stringResource(R.string.grapheneos_discussion_forum),
-                link = "https://discuss.grapheneos.org",
+                link = "https://matrix.to/#/%23general:voidsecurity.tech",
                 showSnackbarError = showSnackbarError
             )
         }
@@ -103,23 +75,7 @@ fun CommunityScreen(
             LinkCardItem(
                 painter = painterResource(id = R.drawable.x_logo),
                 title = stringResource(R.string.twitter),
-                link = "https://x.com/GrapheneOS",
-                showSnackbarError = showSnackbarError
-            )
-        }
-        item {
-            LinkCardItem(
-                painter = painterResource(id = R.drawable.mastodon_logo),
-                title = stringResource(R.string.mastodon),
-                link = "https://grapheneos.social/@GrapheneOS",
-                showSnackbarError = showSnackbarError
-            )
-        }
-        item {
-            LinkCardItem(
-                painter = painterResource(id = R.drawable.bluesky_logo),
-                title = stringResource(R.string.bluesky),
-                link = "https://bsky.app/profile/grapheneos.org",
+                link = "https://x.com/VoidSyndicate",
                 showSnackbarError = showSnackbarError
             )
         }
